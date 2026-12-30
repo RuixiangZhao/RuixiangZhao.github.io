@@ -1,0 +1,16 @@
+_layouts/default.html
+  h_e4ceef33a2406d 6,13
+index.html
+  h_e4ceef33a2406d 10-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "867dd44b32e3d4fae6e231b3c37021731be3dda6",
+  "prompts": {},
+  "humans": {
+    "h_e4ceef33a2406d": {
+      "author": "zrx <zrx@U-H30212KP-2331.local>"
+    }
+  }
+}
