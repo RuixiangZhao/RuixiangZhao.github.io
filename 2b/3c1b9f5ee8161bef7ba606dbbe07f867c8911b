@@ -1,0 +1,21 @@
+index.html
+  s_39f943db574ead::t_07b619d6aeabd3 26-27,36,43-57,62
+static/files/publications/2026_realtime_venus_omni_15.svg
+  s_39f943db574ead::t_f5f7edde8a921d 1-1339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "2b3c1b9f5ee8161bef7ba606dbbe07f867c8911b",
+  "prompts": {},
+  "sessions": {
+    "s_39f943db574ead": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c50e-d91b-7690-9712-cc9f97fd8edd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zrx <zrx@U-H30212KP-2331.local>"
+    }
+  }
+}
